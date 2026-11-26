@@ -1,0 +1,1409 @@
+# Spanish source messages for vf5replays.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: vf5replays/gui.py:956
+msgid " (provisional)"
+msgstr " (provisional)"
+
+#: vf5replays/gui.py:475
+msgid " vs "
+msgstr " vs "
+
+#: vf5replays/gui.py:224
+msgid "A archivo DAT"
+msgstr "To DAT file"
+
+#: vf5replays/gui.py:223
+msgid "A bundle"
+msgstr "To bundle"
+
+#: vf5replays/gui.py:687
+msgid "Abre el combate desde el almacén para editar resultado y notas."
+msgstr "Open the match from the library to edit its result and notes."
+
+#: vf5replays/gui.py:198
+msgid "Abre un archivo DAT, un bundle o el almacén."
+msgstr "Open a DAT file, a bundle, or the library."
+
+#: vf5replays/gui.py:220
+msgid "Abrir"
+msgstr "Open"
+
+#: vf5replays/__main__.py:16
+msgid "Abrir la aplicación de escritorio."
+msgstr "Open the desktop app."
+
+#: vf5replays/gui.py:1384
+msgid "Abrir o crear almacén SQLite"
+msgstr "Open or create a SQLite library"
+
+#: vf5replays/gui.py:1065
+msgid "Abrir repeticiones"
+msgstr "Open replays"
+
+#: vf5replays/gui.py:792 vf5replays/gui.py:1385 vf5replays/gui.py:1393
+msgid "Almacén"
+msgstr "Library"
+
+#: vf5replays/gui.py:1094
+msgid "Almacén inicial"
+msgstr "Library setup"
+
+#: vf5replays/gui.py:1133
+msgid "Almacén local"
+msgstr "Local library"
+
+#: vf5replays/__main__.py:59
+msgid "Anexar una repetición con respaldo."
+msgstr "Append a replay and create a backup."
+
+#: vf5replays/gui.py:794
+msgid "Archivo DAT"
+msgstr "DAT file"
+
+#: vf5replays/gui.py:628
+#, python-brace-format
+msgid "Archivo de origen: {value}"
+msgstr "Source file: {value}"
+
+#: vf5replays/gui.py:1067
+msgid "Archivos de repeticiones"
+msgstr "Replay files"
+
+#: vf5replays/training_ui.py:59
+msgid "Añadir a bundle…"
+msgstr "Add to bundle…"
+
+#: vf5replays/training_ui.py:45
+msgid "Añadir a un bundle existente"
+msgstr "Add to an existing bundle"
+
+#: vf5replays/training_cli.py:20
+msgid "Añadir a un bundle existente."
+msgstr "Add to an existing bundle."
+
+#: vf5replays/gui.py:388
+msgid "Añadir versión…"
+msgstr "Add game version…"
+
+#: vf5replays/gui.py:794
+msgid "Bundle"
+msgstr "Bundle"
+
+#: vf5replays/training_ui.py:46 vf5replays/training_ui.py:49
+msgid "Bundle VF5"
+msgstr "VF5 bundle"
+
+#: vf5replays/gui.py:241
+msgid "Buscar"
+msgstr "Search"
+
+#: vf5replays/__main__.py:18
+msgid "Buscar archivos por cuenta de Steam (solo lectura)."
+msgstr "Find files by Steam account (read only)."
+
+#: vf5replays/gui.py:972
+#, python-brace-format
+msgid "Buscar jugador {value0}: {value1}"
+msgstr "Search for player {value0}: {value1}"
+
+#: vf5replays/exchange.py:145
+msgid "CSV ausente o demasiado grande en el bundle."
+msgstr "The CSV is missing from the bundle or is too large."
+
+#: vf5replays/gui.py:1239
+msgid "CSV creado"
+msgstr "CSV created"
+
+#: vf5replays/gui.py:1236 vf5replays/gui.py:1246
+msgid "CSV de resultados"
+msgstr "Results CSV"
+
+#: vf5replays/gui.py:1172
+#, python-brace-format
+msgid "CSV exportado: {path}"
+msgstr "CSV exported: {path}"
+
+#: vf5replays/review_csv.py:119
+msgid "CSV ilegible; utiliza UTF-8 y un separador de coma, punto y coma o tabulación."
+msgstr "Could not read the CSV. Use UTF-8 and a comma, semicolon, or tab delimiter."
+
+#: vf5replays/training.py:22
+msgid "Cabecera de round truncada."
+msgstr "Truncated round header."
+
+#: vf5replays/core.py:39
+#, python-brace-format
+msgid "Cabecera truncada en {value0}."
+msgstr "Truncated header at {value0}."
+
+#: vf5replays/exchange.py:30
+msgid "Cada entrada debe contener un solo registro."
+msgstr "Each entry must contain exactly one record."
+
+#: vf5replays/gui.py:285
+msgid "Calendario…"
+msgstr "Calendar…"
+
+#: vf5replays/gui.py:61 vf5replays/gui.py:370 vf5replays/gui.py:1226 vf5replays/training_ui.py:60
+msgid "Cancelar"
+msgstr "Cancel"
+
+#: vf5replays/__main__.py:20
+msgid "Carpeta Steam que contiene userdata; se puede repetir."
+msgstr "Steam folder containing userdata. Can be specified more than once."
+
+#: vf5replays/player_catalog.py:149
+msgid "Catálogo de jugadores incompatible."
+msgstr "Unsupported player catalog."
+
+#: vf5replays/gui.py:1226
+msgid "Cerrar"
+msgstr "Close"
+
+#: vf5replays/gui.py:1208
+msgid "Coincidencia ambigua"
+msgstr "Ambiguous match"
+
+#: vf5replays/gui.py:1177
+#, python-brace-format
+msgid "Coincidencias: {matched}. Cambios de campo: {updated}. Conflictos: {conflicts}. Sin coincidencia: {unmatched}. Coincidencias ambiguas: {ambiguous}."
+msgstr "Matches: {matched}. Fields changed: {updated}. Conflicts: {conflicts}. Unmatched: {unmatched}. Ambiguous matches: {ambiguous}."
+
+#: vf5replays/review_csv.py:98
+msgid "Columnas CSV inválidas: se requieren sha256, resultado y notas sin duplicados."
+msgstr "Invalid CSV columns: sha256, resultado, and notas are required and must be unique."
+
+#: vf5replays/training_ui.py:32
+msgid "Completar el tiempo restante de cada round:"
+msgstr "Fill the remaining time in each round:"
+
+#: vf5replays/gui.py:1310
+msgid "Confirma que VF5REVO WS está instalado en este PC, el juego está cerrado y Steam está cerrado o Steam Cloud pausado. Se actualizará el respaldo acumulativo en la carpeta de datos de la aplicación."
+msgstr "Confirm that VF5REVO WS is installed on this PC, the game is closed, and Steam is closed or Steam Cloud is paused. The cumulative backup will be updated in the app data folder."
+
+#: vf5replays/core.py:185
+msgid "Confirma que el juego está cerrado mediante --game-closed."
+msgstr "Confirm that the game is closed by passing --game-closed."
+
+#: vf5replays/gui.py:1313
+msgid "Confirmar incorporación"
+msgstr "Confirm adding replays"
+
+#: vf5replays/__main__.py:63
+msgid "Confirmar que VF5WS está cerrado."
+msgstr "Confirm that VF5WS is closed."
+
+#: vf5replays/__main__.py:84
+msgid "Confirmar una lectura revisada con su fuente."
+msgstr "Confirm a reviewed reading and its source."
+
+#: vf5replays/__main__.py:49
+msgid "Consultar el almacén local."
+msgstr "List replays in the local library."
+
+#: vf5replays/training.py:45
+msgid "Contador RLE inválido."
+msgstr "Invalid RLE counter."
+
+#: vf5replays/gui.py:1396
+msgid "Copia creada"
+msgstr "Backup created"
+
+#: vf5replays/gui.py:974
+#, python-brace-format
+msgid "Copiar nombre al portapapeles: {value0}"
+msgstr "Copy name to clipboard: {value0}"
+
+#: vf5replays/gui.py:1235
+msgid "Crear CSV de resultados"
+msgstr "Create results CSV"
+
+#: vf5replays/__main__.py:65
+msgid "Crear CSV de resultados y notas."
+msgstr "Create a results and notes CSV."
+
+#: vf5replays/gui.py:227
+msgid "Crear CSV…"
+msgstr "Create CSV…"
+
+#: vf5replays/training_ui.py:48
+msgid "Crear bundle de entrenamiento"
+msgstr "Create training bundle"
+
+#: vf5replays/training_ui.py:58
+msgid "Crear bundle nuevo…"
+msgstr "Create new bundle…"
+
+#: vf5replays/gui.py:1392
+msgid "Crear copia transportable del almacén"
+msgstr "Create a portable library backup"
+
+#: vf5replays/gui.py:235
+msgid "Crear entrenamiento"
+msgstr "Create Training"
+
+#: vf5replays/training_ui.py:19
+msgid "Crear repetición de entrenamiento"
+msgstr "Create a training replay"
+
+#: vf5replays/training_cli.py:11
+msgid "Crear una repetición de entrenamiento desde otra."
+msgstr "Create a training replay from an existing replay."
+
+#: vf5replays/gui.py:1369
+#, python-brace-format
+msgid "Cuenta {value0} · {value1}"
+msgstr "Account {value0} · {value1}"
+
+#: vf5replays/gui.py:588 vf5replays/gui.py:932
+#, python-brace-format
+msgid "Código {code}"
+msgstr "Code {code}"
+
+#: vf5replays/gui.py:1328
+msgid "DAT de respaldo actualizados:"
+msgstr "Backup DAT files updated:"
+
+#: vf5replays/gui.py:1330
+msgid "DAT de retiradas actualizados:"
+msgstr "Removed replay DAT files updated:"
+
+#: vf5replays/__main__.py:67
+msgid "DAT o bundle de origen; si se omite, usa el almacén."
+msgstr "Source DAT or bundle. Defaults to the library."
+
+#: vf5replays/review_csv.py:32
+msgid "Datos de revisión inválidos."
+msgstr "Invalid review data."
+
+#: vf5replays/exchange.py:143
+msgid "Declaración de CSV del bundle inválida."
+msgstr "Invalid bundle CSV declaration."
+
+#: vf5replays/training_ui.py:34
+msgid "Dejar en blanco (sin pulsaciones)"
+msgstr "Leave blank (no inputs)"
+
+#: vf5replays/gui.py:707
+msgid "Dejar un campo vacío y guardar elimina su valor. Cancelar conserva los datos."
+msgstr "Save an empty field to clear it. Cancel to keep the current values."
+
+#: vf5replays/gui.py:1357
+msgid "Descargadas"
+msgstr "Downloaded Replays"
+
+#: vf5replays/gui.py:219 vf5replays/gui.py:793
+msgid "Descargadas VF"
+msgstr "VF Downloads"
+
+#: vf5replays/metadata.py:154
+msgid "Desconocida"
+msgstr "Unknown"
+
+#: vf5replays/gui.py:603 vf5replays/gui.py:939 vf5replays/gui.py:952 vf5replays/gui.py:585 vf5replays/gui.py:588 vf5replays/metadata.py:134 vf5replays/stages.py:52
+msgid "Desconocido"
+msgstr "Unknown"
+
+#: vf5replays/gui.py:542
+msgid "Desde"
+msgstr "From"
+
+#: vf5replays/gui.py:1276
+#, python-brace-format
+msgid "Deseleccionaré {count}"
+msgstr "I’ll deselect {count}"
+
+#: vf5replays/gui.py:1305
+#, python-brace-format
+msgid "Destino: {target}\nVersión declarada: {version}\n{before} → {after} repeticiones."
+msgstr "Destination: {target}\nDeclared version: {version}\n{before} → {after} replays."
+
+#: vf5replays/gui.py:349 vf5replays/gui.py:392
+msgid "Detalles"
+msgstr "Details"
+
+#: vf5replays/gui.py:72
+msgid "Do"
+msgstr "Sun"
+
+#: vf5replays/training.py:53
+msgid "Duración de comandos incoherente."
+msgstr "Inconsistent input duration."
+
+#: vf5replays/gui.py:362
+msgid "Editar resultado y notas…"
+msgstr "Edit result and notes…"
+
+#: vf5replays/review_csv.py:108
+msgid "El CSV contiene filas duplicadas para una repetición."
+msgstr "The CSV contains duplicate rows for a replay."
+
+#: vf5replays/exchange.py:167
+msgid "El CSV del bundle no corresponde a sus repeticiones."
+msgstr "The bundle CSV does not match its replays."
+
+#: vf5replays/review_csv.py:116
+msgid "El CSV no contiene repeticiones."
+msgstr "The CSV contains no replays."
+
+#: vf5replays/review_csv.py:71 vf5replays/review_csv.py:88
+msgid "El CSV supera el límite de 4 MiB."
+msgstr "The CSV exceeds the 4 MiB limit."
+
+#: vf5replays/archive.py:41
+#, python-brace-format
+msgid "El DAT tiene más de 100 repeticiones: {path}"
+msgstr "The DAT contains more than 100 replays: {path}"
+
+#: vf5replays/exchange.py:66
+msgid "El archivo DAT de VF5 no admite repeticiones de otros juegos."
+msgstr "The VF5 DAT format does not support replays from other games."
+
+#: vf5replays/gui.py:1161
+msgid "El archivo DAT no conserva los resultados ni las notas. ¿Quieres exportarlos también en un CSV para compartirlos?"
+msgstr "DAT files do not store results or notes. Export them to a CSV as well?"
+
+#: vf5replays/exchange.py:41
+msgid "El archivo cambió durante la lectura. Cierra el juego y vuelve a abrirlo."
+msgstr "The file changed while it was being read. Close the game and open the file again."
+
+#: vf5replays/library.py:40
+msgid "El archivo es una base de datos de otra aplicación."
+msgstr "This database belongs to another application."
+
+#: vf5replays/core.py:34
+msgid "El archivo está vacío."
+msgstr "The file is empty."
+
+#: vf5replays/core.py:160
+msgid "El destino cambió después de la confirmación. Vuelve a revisar la importación."
+msgstr "The destination changed after confirmation. Review the import again."
+
+#: vf5replays/core.py:196
+msgid "El destino cambió durante la preparación."
+msgstr "The destination changed during preparation."
+
+#: vf5replays/core.py:243
+#, python-brace-format
+msgid "El destino cambió tras importar. Registro: {value0}"
+msgstr "The destination changed after the import. Log: {value0}"
+
+#: vf5replays/core.py:239
+msgid "El destino cambió; se conserva el respaldo sin importar."
+msgstr "The destination changed. The backup was kept and the import was cancelled."
+
+#: vf5replays/core.py:154
+msgid "El destino debe ser dl_replay.dat (Descargadas)."
+msgstr "The destination must be dl_replay.dat (Downloaded Replays)."
+
+#: vf5replays/core.py:156
+msgid "El destino no puede ser un enlace simbólico."
+msgstr "The destination cannot be a symbolic link."
+
+#: vf5replays/core.py:148
+msgid "El importador de VF5 no admite repeticiones de otros juegos."
+msgstr "The VF5 importer does not support replays from other games."
+
+#: vf5replays/games.py:73
+msgid "El juego declarado no coincide con el formato y el origen del paquete."
+msgstr "The declared game does not match the package format and source."
+
+#: vf5replays/library.py:284
+msgid "El juego, versión o identidad del CSV no coincide con la repetición."
+msgstr "The CSV game, version, or identity does not match the replay."
+
+#: vf5replays/__main__.py:158
+msgid "El lote de jugadores debe ser JSON UTF-8 válido."
+msgstr "The player batch must be valid UTF-8 JSON."
+
+#: vf5replays/core.py:81
+msgid "El manifiesto debe ser un objeto JSON."
+msgstr "The manifest must be a JSON object."
+
+#: vf5replays/review_csv.py:45
+#, python-brace-format
+msgid "El marcador suma {total} rounds, pero se disputaron {rounds}."
+msgstr "The score adds up to {total} rounds, but {rounds} rounds were played."
+
+#: vf5replays/exchange.py:206 vf5replays/exchange.py:233 vf5replays/exchange.py:199
+msgid "El paquete cambió antes de guardar."
+msgstr "The package changed before it could be saved."
+
+#: vf5replays/exchange.py:223 vf5replays/gui.py:699
+msgid "El paquete cambió durante la lectura."
+msgstr "The package changed while it was being read."
+
+#: vf5replays/exchange.py:163
+msgid "El paquete contiene archivos inesperados."
+msgstr "The package contains unexpected files."
+
+#: vf5replays/core.py:89
+msgid "El paquete debe contener exactamente un registro."
+msgstr "The package must contain exactly one record."
+
+#: vf5replays/core.py:71
+msgid "El paquete debe contener solo manifest.json y replay.bin."
+msgstr "The package must contain only manifest.json and replay.bin."
+
+#: vf5replays/exchange.py:217
+msgid "El paquete está siendo modificado por otra operación."
+msgstr "Another operation is modifying the package."
+
+#: vf5replays/exchange.py:132
+msgid "El paquete supera 64 MiB."
+msgstr "The package exceeds 64 MiB."
+
+#: vf5replays/library.py:149
+msgid "El registro almacenado no coincide con su hash."
+msgstr "The stored record does not match its hash."
+
+#: vf5replays/review_csv.py:41
+msgid "El resultado debe tener el formato jugador1-jugador2, por ejemplo 3-1."
+msgstr "Enter the result in player1-player2 format, for example 3-1."
+
+#: vf5replays/gui.py:389
+msgid "Elegir almacén…"
+msgstr "Choose Library…"
+
+#: vf5replays/gui.py:1360
+msgid "Elegir cuenta de Steam"
+msgstr "Choose a Steam account"
+
+#: vf5replays/gui.py:1360
+msgid "Elegir cuenta de Steam destino"
+msgstr "Choose the destination Steam account"
+
+#: vf5replays/gui.py:53
+msgid "Elegir fecha"
+msgstr "Pick a date"
+
+#: vf5replays/gui.py:1362
+msgid "Elige qué cuenta de Steam quieres ver."
+msgstr "Choose which Steam account to view."
+
+#: vf5replays/exchange.py:128
+msgid "Entradas del paquete inválidas o duplicadas."
+msgstr "Invalid or duplicate package entries."
+
+#: vf5replays/training_ui.py:54
+msgid "Entrenamiento exportado"
+msgstr "Training replay exported"
+
+#: vf5replays/__main__.py:21
+msgid "Enumerar bloques (índices desde 0)."
+msgstr "List replay blocks (zero-based indices)."
+
+#: vf5replays/gui.py:1031
+msgid "Es necesario indicar la versión observada del juego."
+msgstr "Enter the game version shown in the game."
+
+#: vf5replays/gui.py:267 vf5replays/gui.py:542
+msgid "Escenario"
+msgstr "Stage"
+
+#: vf5replays/stages.py:51
+#, python-brace-format
+msgid "Escenario desconocido · Código {code}"
+msgstr "Unknown stage · Code {code}"
+
+#: vf5replays/__main__.py:25 vf5replays/__main__.py:38 vf5replays/__main__.py:53
+msgid "Escenario: nombre, personaje asociado, código o unknown."
+msgstr "Stage name, associated character, code, or unknown."
+
+#: vf5replays/gui.py:614
+#, python-brace-format
+msgid "Escenario: {value}"
+msgstr "Stage: {value}"
+
+#: vf5replays/training.py:50
+msgid "Estado de comandos no compatible."
+msgstr "Unsupported input state."
+
+#: vf5replays/gui.py:661
+msgid "Este combate todavía no tiene notas."
+msgstr "This match has no notes yet."
+
+#: vf5replays/core.py:191
+#, python-brace-format
+msgid "Existe un bloqueo de importación: {value0}"
+msgstr "An import lock exists: {value0}"
+
+#: vf5replays/gui.py:664
+msgid "Exporta los resultados y notas para conservarlos fuera del DAT."
+msgstr "Export results and notes to keep them outside the DAT file."
+
+#: vf5replays/gui.py:1173
+msgid "Exportación completada"
+msgstr "Export complete"
+
+#: vf5replays/gui.py:222
+msgid "Exportar"
+msgstr "Export"
+
+#: vf5replays/gui.py:1149
+msgid "Exportar selección para otro PC"
+msgstr "Export selection to another PC"
+
+#: vf5replays/__main__.py:26
+msgid "Exportar un bloque sin modificarlo."
+msgstr "Export a replay block unchanged."
+
+#: vf5replays/__main__.py:31
+msgid "Exportar una selección a un paquete para otro PC."
+msgstr "Export selected replays to a package for another PC."
+
+#: vf5replays/core.py:93
+msgid "Falta gameBuild."
+msgstr "Missing gameBuild."
+
+#: vf5replays/gui.py:268
+msgid "Fecha desde (aaaa-mm-dd)"
+msgstr "Date from (yyyy-mm-dd)"
+
+#: vf5replays/gui.py:269
+msgid "Fecha hasta (aaaa-mm-dd)"
+msgstr "Date to (yyyy-mm-dd)"
+
+#: vf5replays/gui.py:312
+msgid "Fecha y hora"
+msgstr "Date and time"
+
+#: vf5replays/gui.py:613
+#, python-brace-format
+msgid "Fecha y hora local: {value}"
+msgstr "Local date and time: {value}"
+
+#: vf5replays/gui.py:176
+msgid "Ficheros Versus: Sistema de Estadísticas e Intercambio de Sesiones"
+msgstr "Fight Vault + SIX (Stats, Improvement, eXchange)"
+
+#: vf5replays/review_csv.py:102
+msgid "Filas CSV incompletas o demasiadas filas."
+msgstr "The CSV has incomplete rows or too many rows."
+
+#: vf5replays/core.py:44
+#, python-brace-format
+msgid "Firma de registro desconocida en {value0}."
+msgstr "Unknown record signature at {value0}."
+
+#: vf5replays/exchange.py:138
+msgid "Formato de colección no compatible."
+msgstr "Unsupported collection format."
+
+#: vf5replays/player_catalog.py:170
+msgid "Formato del lote de jugadores no compatible."
+msgstr "Unsupported player batch format."
+
+#: vf5replays/core.py:87
+msgid "Formato o versión de paquete no compatible."
+msgstr "Unsupported package format or version."
+
+#: vf5replays/gui.py:275 vf5replays/gui.py:541 vf5replays/gui.py:312
+msgid "Ganador"
+msgstr "Winner"
+
+#: vf5replays/gui.py:667
+msgid "Guarda el combate en el almacén para editar su resultado y notas."
+msgstr "Save the match to the library to edit its result and notes."
+
+#: vf5replays/gui.py:1140 vf5replays/gui.py:1346
+msgid "Guardadas"
+msgstr "Saved"
+
+#: vf5replays/training_ui.py:54
+#, python-brace-format
+msgid "Guardado en {value0}"
+msgstr "Saved to {value0}"
+
+#: vf5replays/gui.py:368
+msgid "Guardar cambios"
+msgstr "Save Changes"
+
+#: vf5replays/gui.py:391 vf5replays/gui.py:999
+msgid "Guardar en el almacén"
+msgstr "Save to Library"
+
+#: vf5replays/__main__.py:46
+msgid "Guardar un paquete recibido en el almacén local."
+msgstr "Save a received package to the local library."
+
+#: vf5replays/gui.py:1265
+#, python-brace-format
+msgid "Has seleccionado {count} repeticiones. Descargadas admite {limit} por vez."
+msgstr "You selected {count} replays. Downloaded Replays accepts {limit} at a time."
+
+#: vf5replays/library.py:217
+msgid "Hash del almacén incorrecto."
+msgstr "Incorrect library hash."
+
+#: vf5replays/review_csv.py:106
+msgid "Hash inválido en el CSV."
+msgstr "Invalid hash in the CSV."
+
+#: vf5replays/exchange.py:152
+msgid "Hash inválido en el manifiesto."
+msgstr "Invalid hash in the manifest."
+
+#: vf5replays/gui.py:543
+msgid "Hasta"
+msgstr "To"
+
+#: vf5replays/core.py:164
+msgid "Hay repeticiones duplicadas en la selección o en el destino."
+msgstr "There are duplicate replays in the selection or destination."
+
+#: vf5replays/core.py:150
+msgid "Hay repeticiones sin versión de origen confirmada."
+msgstr "Some replays have no confirmed source game version."
+
+#: vf5replays/gui.py:1363
+msgid "Hay varias cuentas con Descargadas. Elige dónde añadir las repeticiones."
+msgstr "Several Steam accounts have downloaded replays. Choose where to add the selection."
+
+#: vf5replays/games.py:63
+msgid "Identidad de juego inválida."
+msgstr "Invalid game identity."
+
+#: vf5replays/exchange.py:176
+msgid "Identidad incompatible en el CSV del bundle."
+msgstr "Incompatible identity in the bundle CSV."
+
+#: vf5replays/gui.py:1255
+msgid "Importación de CSV completada"
+msgstr "CSV import complete"
+
+#: vf5replays/gui.py:228
+msgid "Importar CSV…"
+msgstr "Import CSV…"
+
+#: vf5replays/gui.py:1245
+msgid "Importar datos de CSV"
+msgstr "Import CSV data"
+
+#: vf5replays/gui.py:1221
+msgid "Importar sin sustituir datos existentes"
+msgstr "Import without replacing existing values"
+
+#: vf5replays/__main__.py:76
+msgid "Importar un lote documentado de jugadores."
+msgstr "Import a documented batch of players."
+
+#: vf5replays/gui.py:1224
+msgid "Importar y sustituir los datos en conflicto"
+msgstr "Import and replace conflicting values"
+
+#: vf5replays/gui.py:1331
+msgid "Incorporación completada"
+msgstr "Replays added"
+
+#: vf5replays/__main__.py:71
+msgid "Incorporar resultados y notas al almacén."
+msgstr "Import results and notes into the library."
+
+#: vf5replays/gui.py:1051
+msgid "Indica la nueva versión de VF5REVO WS."
+msgstr "Enter the new VF5REVO WS version."
+
+#: vf5replays/gui.py:1041
+msgid "Indica la versión de VF5REVO WS instalada en el destino."
+msgstr "Enter the VF5REVO WS version installed at the destination."
+
+#: vf5replays/gui.py:1039
+msgid "Indica la versión de VF5REVO WS. Se guardará como predeterminada."
+msgstr "Enter the VF5REVO WS version. It will be saved as the default."
+
+#: vf5replays/gui.py:1043
+msgid "Indica la versión de origen de estas repeticiones."
+msgstr "Enter the source game version of these replays."
+
+#: vf5replays/core.py:106 vf5replays/exchange.py:37
+msgid "Indica la versión observada del juego."
+msgstr "Enter the version shown in the game."
+
+#: vf5replays/__main__.py:168
+msgid "Indica una fuente para confirmar la transcripción."
+msgstr "Provide a source to confirm the transcription."
+
+#: vf5replays/gui.py:1002
+msgid "Intro. Juego"
+msgstr "Add to Game"
+
+#: vf5replays/gui.py:1278
+msgid "Introducir las 100 primeras y dejar el resto seleccionado"
+msgstr "Add the first 100 and keep the rest selected"
+
+#: vf5replays/gui.py:218
+msgid "Ir al almacén"
+msgstr "Go to Library"
+
+#: vf5replays/gui.py:72
+msgid "Ju"
+msgstr "Thu"
+
+#: vf5replays/games.py:66
+msgid "Juego no compatible: falta un adaptador para esta entrega."
+msgstr "Unsupported game: this release has no adapter."
+
+#: vf5replays/gui.py:608
+#, python-brace-format
+msgid "Juego: {value}"
+msgstr "Game: {value}"
+
+#: vf5replays/gui.py:245
+msgid "Jugador o personaje · busca en ambos lados del combate"
+msgstr "Player or character · searches both sides of the match"
+
+#: vf5replays/gui.py:616
+#, python-brace-format
+msgid "Jugador {side}: {name}"
+msgstr "Player {side}: {name}"
+
+#: vf5replays/gui.py:312
+msgid "Jugadores"
+msgstr "Players"
+
+#: vf5replays/training.py:128
+msgid "La comprobación de comandos ha fallado."
+msgstr "Input validation failed."
+
+#: vf5replays/__main__.py:97
+msgid "La interfaz necesita Tkinter. En Windows instala Python con Tcl/Tk; en Linux instala el paquete python3-tk de tu distribución."
+msgstr "The interface requires Tkinter. On Windows, install Python with Tcl/Tk. On Linux, install python3-tk for your distribution."
+
+#: vf5replays/training.py:58
+msgid "La repetición no contiene rounds."
+msgstr "The replay contains no rounds."
+
+#: vf5replays/library.py:243 vf5replays/library.py:213
+msgid "La repetición no existe en el almacén."
+msgstr "The replay is not in the library."
+
+#: vf5replays/library.py:157
+msgid "La repetición ya está guardada con otra versión declarada."
+msgstr "The replay is already saved under a different declared version."
+
+#: vf5replays/exchange.py:88
+msgid "La selección contiene duplicados."
+msgstr "The selection contains duplicates."
+
+#: vf5replays/exchange.py:92
+msgid "La selección supera 64 MiB; exporta menos repeticiones."
+msgstr "The selection exceeds 64 MiB. Export fewer replays."
+
+#: vf5replays/player_catalog.py:286
+msgid "La transcripción indicada no existe."
+msgstr "The specified transcription does not exist."
+
+#: vf5replays/core.py:223
+msgid "La verificación del temporal ha fallado."
+msgstr "The temporary file failed verification."
+
+#: vf5replays/core.py:152
+msgid "La versión declarada del destino no coincide con gameBuild."
+msgstr "The declared destination version does not match gameBuild."
+
+#: vf5replays/exchange.py:148
+msgid "La versión del bundle no admite CSV."
+msgstr "This bundle version does not support CSV."
+
+#: vf5replays/gui.py:1196
+msgid "Las celdas vacías conservan los valores existentes. Elige cómo importar los datos."
+msgstr "Blank cells keep the existing values. Choose how to import the data."
+
+#: vf5replays/gui.py:666
+msgid "Las notas cambian al seleccionar otro combate."
+msgstr "Select another match to see its notes."
+
+#: vf5replays/gui.py:653
+msgid "Las notas contienen únicamente texto de los usuarios."
+msgstr "Notes contain only text entered by users."
+
+#: vf5replays/training.py:17
+msgid "Layout de entrenamiento no compatible."
+msgstr "Unsupported training replay layout."
+
+#: vf5replays/gui.py:625
+msgid "Lectura de reglas provisional."
+msgstr "Provisional rules reading."
+
+#: vf5replays/gui.py:445
+#, python-brace-format
+msgid "Lectura para revisar: {name} → {reading} · {status}"
+msgstr "Reading to review: {name} → {reading} · {status}"
+
+#: vf5replays/gui.py:303
+msgid "Limpiar filtros"
+msgstr "Clear Filters"
+
+#: vf5replays/gui.py:1356
+msgid "Localizar dl_replay.dat manualmente"
+msgstr "Locate dl_replay.dat manually"
+
+#: vf5replays/training.py:32
+msgid "Longitud de comandos inválida."
+msgstr "Invalid input length."
+
+#: vf5replays/core.py:42
+#, python-brace-format
+msgid "Longitud de registro inválida en {value0}."
+msgstr "Invalid record length at {value0}."
+
+#: vf5replays/gui.py:651
+msgid "Los detalles aparecen al seleccionar un combate de la lista."
+msgstr "Select a match to see its details."
+
+#: vf5replays/training.py:122
+msgid "Los tiempos del original no admiten esta duración."
+msgstr "The original replay timings do not support this duration."
+
+#: vf5replays/player_catalog.py:179
+#, python-brace-format
+msgid "Lote de jugadores inválido: {detail}"
+msgstr "Invalid player batch: {detail}"
+
+#: vf5replays/gui.py:72
+msgid "Lu"
+msgstr "Mon"
+
+#: vf5replays/gui.py:1263
+msgid "Límite de Descargadas"
+msgstr "Downloaded Replays limit"
+
+#: vf5replays/gui.py:72
+msgid "Ma"
+msgstr "Tue"
+
+#: vf5replays/exchange.py:130
+msgid "Manifiesto ausente o demasiado grande."
+msgstr "The manifest is missing or too large."
+
+#: vf5replays/exchange.py:26
+msgid "Manifiesto de repetición inválido."
+msgstr "Invalid replay manifest."
+
+#: vf5replays/core.py:73
+msgid "Manifiesto demasiado grande."
+msgstr "The manifest is too large."
+
+#: vf5replays/metadata.py:42 vf5replays/metadata.py:52
+msgid "Metadatos de jugadores inválidos."
+msgstr "Invalid player metadata."
+
+#: vf5replays/exchange.py:102
+msgid "Metadatos demasiado grandes."
+msgstr "The metadata is too large."
+
+#: vf5replays/gui.py:72
+msgid "Mi"
+msgstr "Wed"
+
+#: vf5replays/gui.py:387
+msgid "Más"
+msgstr "More"
+
+#: vf5replays/gui.py:110
+msgid "Más acciones"
+msgstr "More Actions"
+
+#: vf5replays/gui.py:312
+msgid "N.º"
+msgstr "No."
+
+#: vf5replays/__main__.py:69 vf5replays/training_cli.py:15
+msgid "Necesario si el origen es un .dat."
+msgstr "Required when the source is a DAT file."
+
+#: vf5replays/gui.py:1354
+msgid "No se encontraron Descargadas"
+msgstr "Downloaded Replays not found"
+
+#: vf5replays/gui.py:1099
+msgid "No se encontró VF5REVO WS en las ubicaciones de Steam detectadas."
+msgstr "VF5REVO WS was not found in the detected Steam locations."
+
+#: vf5replays/gui.py:1355
+msgid "No se encontró dl_replay.dat en las cuentas de Steam detectadas. Puedes localizarlo manualmente en la siguiente ventana. Si todavía no existe, descarga una repetición desde el juego primero."
+msgstr "dl_replay.dat was not found for the detected Steam accounts. You can locate it in the next dialog. If the file does not exist yet, first download a replay in the game."
+
+#: vf5replays/gui.py:1125
+msgid "No se pudieron leer o guardar estos archivos:"
+msgstr "Could not read or save these files:"
+
+#: vf5replays/gui.py:1403
+#, python-brace-format
+msgid "No se pudo abrir la interfaz gráfica: {value0}"
+msgstr "Could not open the desktop interface: {value0}"
+
+#: vf5replays/gui.py:98
+msgid "No se pudo completar"
+msgstr "Could Not Complete"
+
+#: vf5replays/archive.py:104
+msgid "No se pudo verificar el DAT de repeticiones retiradas."
+msgstr "Could not verify the removed replay DAT file."
+
+#: vf5replays/core.py:212
+msgid "No se pudo verificar el respaldo."
+msgstr "Could not verify the backup."
+
+#: vf5replays/gui.py:384
+msgid "No se pueden añadir al JUEGO de una vez."
+msgstr "Too many replays to add to the game at once."
+
+#: vf5replays/exchange.py:95
+msgid "No se pueden omitir los datos de revisión al exportar sin CSV."
+msgstr "Review data cannot be omitted when exporting without a CSV."
+
+#: vf5replays/gui.py:348 vf5replays/gui.py:350 vf5replays/gui.py:312 vf5replays/gui.py:1185
+msgid "Notas"
+msgstr "Notes"
+
+#: vf5replays/review_csv.py:49
+msgid "Notas demasiado largas o con caracteres inválidos."
+msgstr "The notes are too long or contain invalid characters."
+
+#: vf5replays/metadata.py:136
+#, python-brace-format
+msgid "Nv. {level}"
+msgstr "Lv. {level}"
+
+#: vf5replays/training.py:27
+msgid "Número o duración de round inválidos."
+msgstr "Invalid round count or duration."
+
+#: vf5replays/core.py:96
+msgid "Origen del paquete no compatible."
+msgstr "Unsupported package source."
+
+#: vf5replays/archive.py:22
+msgid "Otra operación está guardando las repeticiones retiradas."
+msgstr "Another operation is saving removed replays."
+
+#: vf5replays/training.py:39
+msgid "Padding de comandos inválido."
+msgstr "Invalid input padding."
+
+#: vf5replays/core.py:79 vf5replays/exchange.py:183
+#, python-brace-format
+msgid "Paquete ilegible: {value0}"
+msgstr "Could not read the package: {value0}"
+
+#: vf5replays/gui.py:1068
+msgid "Paquetes VF5"
+msgstr "VF5 packages"
+
+#: vf5replays/gui.py:659
+msgid "Pendiente"
+msgstr "Pending"
+
+#: vf5replays/gui.py:541
+msgid "Personaje"
+msgstr "Character"
+
+#: vf5replays/gui.py:266
+msgid "Personaje o código"
+msgstr "Character or code"
+
+#: vf5replays/gui.py:617
+#, python-brace-format
+msgid "Personaje: {value}"
+msgstr "Character: {value}"
+
+#: vf5replays/gui.py:312
+msgid "Personajes"
+msgstr "Characters"
+
+#: vf5replays/gui.py:612
+#, python-brace-format
+msgid "Plataforma: {value}"
+msgstr "Platform: {value}"
+
+#: vf5replays/__main__.py:80
+msgid "Proponer lecturas de un nombre sin conexión."
+msgstr "Suggest name readings offline."
+
+#: vf5replays/gui.py:1396
+msgid "Puedes abrir esta copia con Elegir almacén en otro PC."
+msgstr "Use Choose Library to open this backup on another PC."
+
+#: vf5replays/gui.py:446
+#, python-brace-format
+msgid "Puedes buscar: {name} → {reading} · {status}"
+msgstr "Search for: {name} → {reading} · {status}"
+
+#: vf5replays/gui.py:1100
+msgid "Pulsa Abrir y selecciona un archivo de repeticiones para empezar a llenar el almacén."
+msgstr "Click Open and select a replay file to start filling the library."
+
+#: vf5replays/gui.py:256
+msgid "Quitar selección"
+msgstr "Clear Selection"
+
+#: vf5replays/gui.py:270 vf5replays/gui.py:543
+msgid "Rango desde"
+msgstr "Rank from"
+
+#: vf5replays/gui.py:271 vf5replays/gui.py:544
+msgid "Rango hasta"
+msgstr "Rank to"
+
+#: vf5replays/gui.py:618
+#, python-brace-format
+msgid "Rango: {value}"
+msgstr "Rank: {value}"
+
+#: vf5replays/exchange.py:155
+msgid "Registro ausente o duplicado."
+msgstr "Missing or duplicate record."
+
+#: vf5replays/gui.py:1239
+msgid "Rellena resultado en orden jugador1-jugador2 (por ejemplo 3-1) y escribe tus comentarios en notas. Conserva las columnas de identificación."
+msgstr "Enter the player1-player2 score in resultado (for example, 3-1) and comments in notas. Keep the identification columns."
+
+#: vf5replays/training.py:87
+msgid "Relleno de comandos no válido."
+msgstr "Invalid input filler."
+
+#: vf5replays/gui.py:199
+msgid "Repeticiones"
+msgstr "Replays"
+
+#: vf5replays/__main__.py:14
+msgid "Repeticiones VF5WS para PC/Steam: herramienta experimental."
+msgstr "VF5WS replays for PC/Steam: experimental tool."
+
+#: vf5replays/gui.py:1123
+#, python-brace-format
+msgid "Repeticiones de Descargadas añadidas al almacén: {count}."
+msgstr "Downloaded replays added to the library: {count}."
+
+#: vf5replays/gui.py:1147 vf5replays/gui.py:1069
+msgid "Repeticiones del juego"
+msgstr "Game replays"
+
+#: vf5replays/gui.py:1339
+msgid "Repeticiones retiradas"
+msgstr "Removed replays"
+
+#: vf5replays/training_ui.py:33
+msgid "Repetir los comandos del round original"
+msgstr "Repeat inputs from the original round"
+
+#: vf5replays/gui.py:390
+msgid "Respaldar almacén…"
+msgstr "Back Up Library…"
+
+#: vf5replays/gui.py:312 vf5replays/gui.py:1185
+msgid "Resultado"
+msgstr "Result"
+
+#: vf5replays/review_csv.py:36
+msgid "Resultado y notas deben ser texto."
+msgstr "Result and notes must be text."
+
+#: vf5replays/gui.py:660
+#, python-brace-format
+msgid "Resultado · {result}"
+msgstr "Result · {result}"
+
+#: vf5replays/gui.py:226 vf5replays/gui.py:1160
+msgid "Resultados y Notas"
+msgstr "Results and Notes"
+
+#: vf5replays/gui.py:1192
+msgid "Resultados y notas del CSV"
+msgstr "CSV results and notes"
+
+#: vf5replays/gui.py:274 vf5replays/gui.py:547 vf5replays/gui.py:621
+msgid "Rounds disputados"
+msgstr "Rounds played"
+
+#: vf5replays/__main__.py:55
+msgid "Rounds necesarios para ganar (lectura provisional)."
+msgstr "Rounds required to win (provisional reading)."
+
+#: vf5replays/gui.py:273 vf5replays/gui.py:546 vf5replays/gui.py:620
+msgid "Rounds para ganar"
+msgstr "Rounds to win"
+
+#: vf5replays/__main__.py:56
+msgid "Rounds realmente registrados."
+msgstr "Actual recorded rounds."
+
+#: vf5replays/core.py:91
+msgid "SHA-256 de replay.bin incorrecto."
+msgstr "Incorrect SHA-256 for replay.bin."
+
+#: vf5replays/training_ui.py:25
+msgid "Salud Player_1"
+msgstr "Player_1 health"
+
+#: vf5replays/training_ui.py:25
+msgid "Salud Player_2"
+msgstr "Player_2 health"
+
+#: vf5replays/gui.py:1097
+msgid "Se encontró VF5REVO WS en Steam, pero no su archivo de repeticiones descargadas."
+msgstr "VF5REVO WS was found in Steam, but its downloaded replay file is missing."
+
+#: vf5replays/core.py:167
+msgid "Se ha alcanzado el límite de 100 repeticiones."
+msgstr "The 100-replay limit has been reached."
+
+#: vf5replays/gui.py:1197
+msgid "Se han conservado los valores existentes en conflicto."
+msgstr "Existing values were kept where conflicts were found."
+
+#: vf5replays/gui.py:1308
+#, python-brace-format
+msgid "Se retirarán {count} repeticiones antiguas para hacer sitio."
+msgstr "{count} older replays will be removed to make room."
+
+#: vf5replays/__main__.py:54
+msgid "Segundos configurados por round (lectura provisional)."
+msgstr "Seconds configured per round (provisional reading)."
+
+#: vf5replays/core.py:144 vf5replays/exchange.py:62
+msgid "Selecciona al menos una repetición."
+msgstr "Select at least one replay."
+
+#: vf5replays/exchange.py:35
+msgid "Selecciona dl_replay.dat, my_replay.dat u ol_replay.dat."
+msgstr "Select dl_replay.dat, my_replay.dat, or ol_replay.dat."
+
+#: vf5replays/gui.py:1088
+msgid "Selecciona el dl_replay.dat de la carpeta remote de la cuenta de Steam."
+msgstr "Select dl_replay.dat from the Steam account’s remote folder."
+
+#: vf5replays/review_csv.py:55
+msgid "Selecciona entre 1 y 1000 repeticiones para el CSV."
+msgstr "Select between 1 and 1000 replays for the CSV."
+
+#: vf5replays/exchange.py:83
+#, python-brace-format
+msgid "Selecciona entre 1 y {value0} repeticiones."
+msgstr "Select between 1 and {value0} replays."
+
+#: vf5replays/gui.py:203 vf5replays/gui.py:644
+msgid "Selecciona un combate"
+msgstr "Select a match"
+
+#: vf5replays/training_ui.py:17
+msgid "Selecciona un solo combate como base del entrenamiento."
+msgstr "Select a single match as the basis for training."
+
+#: vf5replays/gui.py:690
+msgid "Selecciona un solo combate para editar resultado y notas."
+msgstr "Select a single match to edit its result and notes."
+
+#: vf5replays/gui.py:1019
+msgid "Selecciona una o varias repeticiones de la lista."
+msgstr "Select one or more replays from the list."
+
+#: vf5replays/gui.py:255
+msgid "Seleccionar todos"
+msgstr "Select All"
+
+#: vf5replays/gui.py:1148
+msgid "Selección VF5"
+msgstr "VF5 Selection"
+
+#: vf5replays/training_ui.py:35
+msgid "Si reduces el tiempo, se recortan los comandos.\nNombres: Player_1 y Player_2. Se conservan personajes y rounds.\nEdición experimental: comprueba el resultado en el juego."
+msgstr "Shorter times trim the inputs.\nNames become Player_1 and Player_2. Characters and rounds are kept.\nExperimental feature: check the result in the game."
+
+#: vf5replays/gui.py:1207
+msgid "Sin coincidencia"
+msgstr "No match"
+
+#: vf5replays/__main__.py:75
+msgid "Sustituir explícitamente los datos en conflicto."
+msgstr "Explicitly replace conflicting values."
+
+#: vf5replays/gui.py:72
+msgid "Sá"
+msgstr "Sat"
+
+#: vf5replays/gui.py:891
+msgid "Sí"
+msgstr "Yes"
+
+#: vf5replays/exchange.py:158
+msgid "Tamaño de registro inválido."
+msgstr "Invalid record size."
+
+#: vf5replays/core.py:75
+msgid "Tamaño de replay.bin incorrecto."
+msgstr "Incorrect replay.bin size."
+
+#: vf5replays/gui.py:545
+msgid "Tiempo"
+msgstr "Time"
+
+#: vf5replays/gui.py:272
+msgid "Tiempo por round"
+msgstr "Time per round"
+
+#: vf5replays/gui.py:619 vf5replays/training_ui.py:24
+msgid "Tiempo por round (s)"
+msgstr "Time per round (s)"
+
+#: vf5replays/training_ui.py:42
+msgid "Tiempo y salud deben ser números enteros."
+msgstr "Time and health must be whole numbers."
+
+#: vf5replays/gui.py:1376
+msgid "Usar esta cuenta"
+msgstr "Use this account"
+
+#: vf5replays/gui.py:265 vf5replays/gui.py:541
+msgid "Usuario"
+msgstr "Player name"
+
+#: vf5replays/__main__.py:57
+msgid "Validar un paquete y mostrar su manifiesto."
+msgstr "Validate a package and display its manifest."
+
+#: vf5replays/gui.py:627
+msgid "Variante de entrenamiento"
+msgstr "Training variant"
+
+#: vf5replays/library.py:286
+msgid "Varias filas del CSV apuntan a la misma repetición."
+msgstr "Multiple CSV rows refer to the same replay."
+
+#: vf5replays/gui.py:649
+#, python-brace-format
+msgid "Versiones en la selección: {versions}"
+msgstr "Versions in selection: {versions}"
+
+#: vf5replays/review_csv.py:110
+msgid "Versión de CSV no compatible."
+msgstr "Unsupported CSV version."
+
+#: vf5replays/library.py:37
+msgid "Versión del almacén no compatible."
+msgstr "Unsupported library version."
+
+#: vf5replays/gui.py:1025
+msgid "Versión del juego"
+msgstr "Game version"
+
+#: vf5replays/gui.py:1054
+msgid "Versión predeterminada"
+msgstr "Default version"
+
+#: vf5replays/gui.py:609
+#, python-brace-format
+msgid "Versión: {value}"
+msgstr "Version: {value}"
+
+#: vf5replays/gui.py:72
+msgid "Vi"
+msgstr "Fri"
+
+#: vf5replays/gui.py:440
+msgid "ambigua"
+msgstr "ambiguous"
+
+#: vf5replays/gui.py:440
+msgid "documentada"
+msgstr "documented"
+
+#: vf5replays/gui.py:440
+msgid "propuesta"
+msgstr "suggested"
+
+#: vf5replays/gui.py:559
+#, python-brace-format
+msgid "{arrow} Filtros avanzados · {count} activos"
+msgstr "{arrow} Advanced Filters · {count} active"
+
+#: vf5replays/gui.py:643
+#, python-brace-format
+msgid "{count} combates seleccionados"
+msgstr "{count} matches selected"
+
+#: vf5replays/gui.py:1326
+#, python-brace-format
+msgid "{count} repeticiones añadidas a Descargadas."
+msgstr "{count} replays added to Downloaded Replays."
+
+#: vf5replays/gui.py:989
+#, python-brace-format
+msgid "{count} seleccionadas"
+msgstr "{count} selected"
+
+#: vf5replays/gui.py:657 vf5replays/gui.py:889
+#, python-brace-format
+msgid "{first} vs {second}"
+msgstr "{first} vs {second}"
+
+#: vf5replays/gui.py:1184
+#, python-brace-format
+msgid "{hash} · {field}: actual «{current}»; CSV «{incoming}»"
+msgstr "{hash} · {field}: current “{current}”; CSV “{incoming}”"
+
+#: vf5replays/gui.py:623
+#, python-brace-format
+msgid "{label}: {value}"
+msgstr "{label}: {value}"
+
+#: vf5replays/gui.py:570
+#, python-brace-format
+msgid "{label}: {value} ×"
+msgstr "{label}: {value} ×"
+
+#: vf5replays/metadata.py:136
+#, python-brace-format
+msgid "{name} · Nv. {level}"
+msgstr "{name} · Lv. {level}"
+
+#: vf5replays/gui.py:1140 vf5replays/gui.py:1346
+#, python-brace-format
+msgid "{value0} añadidas; {value1} ya estaban guardadas."
+msgstr "{value0} added; {value1} already saved."
+
+#: vf5replays/gui.py:1170
+#, python-brace-format
+msgid "{value0} repeticiones exportadas."
+msgstr "{value0} replays exported."
+
+#: vf5replays/gui.py:954
+#, python-brace-format
+msgid "{value0} s"
+msgstr "{value0} s"
+
+#: vf5replays/training.py:85
+#, python-brace-format
+msgid "{value0}: indica un entero entre 1 y {value1}."
+msgstr "{value0}: enter a whole number between 1 and {value1}."
+
+#: vf5replays/gui.py:987
+#, python-brace-format
+msgid "{visible} resultados · {total} repeticiones"
+msgstr "{visible} results · {total} replays"
+
+#: vf5replays/gui.py:1339
+#, python-brace-format
+msgid "¿Quieres añadir al almacén las {count} repeticiones retiradas que aún faltan?"
+msgstr "Add the {count} removed replays still missing from the library?"
+
+#: vf5replays/gui.py:1054
+#, python-brace-format
+msgid "¿Quieres usar {version} como predeterminada a partir de ahora? Si eliges No, se preguntará la versión en cada operación."
+msgstr "Use {version} as the default from now on? If you choose No, you will be asked for the version each time."
+
+#: vf5replays/__main__.py:113 vf5replays/__main__.py:133 vf5replays/core.py:104 vf5replays/training_cli.py:28
+msgid "Índice fuera de rango (el primer bloque es 0)."
+msgstr "Index out of range (zero-based)."
+
+#: vf5replays/gui.py:629
+#, python-brace-format
+msgid "Índice original (desde 0): {value}"
+msgstr "Original index (zero-based): {value}"
